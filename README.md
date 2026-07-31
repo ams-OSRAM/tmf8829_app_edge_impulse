@@ -32,9 +32,12 @@ For live classification to work, add a HMAC Keys as well. This key needs to have
 ### Virtual environment
 
 Recommendation is to set-up a virtual environment. Open your favourite Windows PowerShell, VisualStudio Code etc.
-To install a virtual environment named env, and use it:   
+To install a virtual environment named env, and use it:
+```sh
 python -m venv env
+# If PowerShell blocks the script, run: Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
 ./env/Scripts/Activate.ps1
+```
 
 ### Install libraries
 
